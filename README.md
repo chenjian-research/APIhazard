@@ -1,6 +1,6 @@
 Overview
 
-In this manuscript, we developed three extreme gradient boosting (XGBoost) models to predict the pharmaceutical exceedance for three representative trophic level species, including E. coli, R. subcapitata, and D. magna. The machine-learning models were implemented in Jupyter Notebook (V.7.0.8) using Python 3.12.
+We developed three extreme gradient boosting (XGBoost) models to predict the pharmaceutical exceedance for three representative trophic level species, including E. coli, R. subcapitata, and D. magna. The machine-learning models were implemented in Jupyter Notebook (V.7.0.8) using Python 3.12.
 
 Hardware requirements:
 
@@ -26,13 +26,13 @@ After installing Python and Jupyter Notebook, you need install the following Pyt
 
 Running the demo:
 
-We have provided three demonstration notebook (‘Demo for E. coli.ipynb’, ‘Demo for R. subcapitata.ipynb’, ’Demo for D. magna.ipynb’) and dataset files (‘Demo_ecoli.csv’, ‘Demo_algae.csv’, ‘Demo_dama.csv’ for training/testing and ‘Demo_prediction.csv’ (Demo_prediction.7z) for prediction). These allow you to reproduce our results for predicting pharmaceutical exceedance for E. coli, R. subcapitata, and D. magna in global rivers at a 2 km resolution using the XGBoost model.
+
 
 Step-by-Step Instructions:
 
-Model training and evaluation (take ‘Demo for E. coli.ipynb’ as an example)
+Model training and evaluation
 
-In the first cell, you can load and run the code to input the training and test sets (‘Demo_ecoli.csv’). The code will train the XGBoost model and evaluate its performance using metrics such as accuracy, specificity, sensitivity, and AUC (area under the ROC curve).
+In the first cell, you can load and run the code to input the training and test sets. The code will train the XGBoost model and evaluate its performance using metrics such as accuracy, specificity, sensitivity, and AUC (area under the ROC curve).
 
 Plot ROC curve
 
@@ -52,7 +52,7 @@ In the fifth cell, you can execute the code to identify the threshold point wher
 
 Prediction on riverine grid cells
 
-In the sixth cell, you can input the prediction dataset (Demo_prediction.csv) and run the code to predict pharmaceutical exceedance for E. coli in 223,152 global riverine grid cells.
+In the sixth cell, you can input the prediction dataset and run the code to predict pharmaceutical exceedance for E. coli in 223,152 global riverine grid cells.
 
 Global visualization
 
@@ -61,9 +61,9 @@ In the seventh cell, you can run the code to map the pharmaceutical exceedance f
 
 Support and Feedback
 
-We welcome any questions, comments, or suggestions regarding the code, data, or analysis workflow.
+We welcome any questions, comments, or suggestions.
 
-Thank you for your interest in our work!
+Thank you for your interest.
 
 Best wishes,
 
